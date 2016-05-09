@@ -1,1 +1,1 @@
-Cardigan is a killer platform for creating the next car apps!
+Cardigan is a platform for creating the next car apps!
