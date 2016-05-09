@@ -1,1 +1,1 @@
-chill bro!
+Cardigan is a killer platform for creating the next car apps!
