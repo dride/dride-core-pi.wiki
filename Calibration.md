@@ -1,20 +1,32 @@
-How to calibrate your Cardigan camera?
+In order to calibrate your Cardigan you need to open the file defaults.cfg and edit the variables to fit your needs.
+
+Make sure your road frame will look only on the road, Avoid the sky line and the car hood.
+![Road frame](https://getcardigan.com/assets/img/1.png)
 
 
-# picture calibration
+# Variable explained
 
+# Calibration flag (Will be used for automatic calibration
+need_to_calibrate = False
 # FPS
-FPS = 8
+fps = 8
 # X value of avg center of lane
-LANE_CENTER = 100
+lane_center = 100
 
 # Left upper point of road window
-Y1 = 170  # 4.5.16 ->200
-X1 = 150
+x1 = 80
+y1 = 220
 
-ROAD_HEIGHT = 250
-ROAD_WIDTH = 300
-# delta for where to find cars square
-deltaX = 160
-deltaY = -70
-SQUARE_WIDTH = 160
+# Road frame size
+road_height = 120
+road_width = 400
+
+# car detection are of interest size
+square_width = 40
+square_height = 40
+
+## If the video needs to be flipped
+flip = True
+
+# In debug mode the system will save data and output the process in real time.
+debug = True
