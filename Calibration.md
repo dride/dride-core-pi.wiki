@@ -6,27 +6,27 @@ Make sure your road frame will look only on the road, Avoid the sky line and the
 
 # Variable explained
 
-# Calibration flag (Will be used for automatic calibration
+## Calibration flag (Will be used for automatic calibration
 need_to_calibrate = False
-# FPS
+## FPS
 fps = 8
-# X value of avg center of lane
+## X value of avg center of lane
 lane_center = 100
 
-# Left upper point of road window
+## Left upper point of road window
 x1 = 80
 y1 = 220
 
-# Road frame size
+## Road frame size
 road_height = 120
 road_width = 400
 
-# car detection are of interest size
+## car detection are of interest size
 square_width = 40
 square_height = 40
 
 ## If the video needs to be flipped
 flip = True
 
-# In debug mode the system will save data and output the process in real time.
+## In debug mode the system will save data and output the process in real time.
 debug = True
