@@ -13,7 +13,7 @@ fps = 8
 #### X value of avg center of lane
 lane_center = 100
 
-## Left upper point of road window
+#### Left upper point of road window
 x1 = 80
 y1 = 220
 
