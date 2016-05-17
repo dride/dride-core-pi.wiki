@@ -6,7 +6,7 @@ Make sure your road frame will look only on the road, Avoid the sky line and the
 
 # Variable explained
 
-### Calibration flag (Will be used for automatic calibration
+#### Calibration flag (Will be used for automatic calibration
 need_to_calibrate = False
 ## FPS
 fps = 8
