@@ -66,7 +66,7 @@ Make sure everything is up to date
     $ git clone https://github.com/CardiganCam/Cardigan.git
     $ cd Cardigan
 
-## Final Step
+## Run Cardigan
 
     python ~/Cardigan/main.py
 
