@@ -1,1 +1,1 @@
-Welcome to the cardiganCamVision wiki!
+Welcome to the Cardigan Wiki!
