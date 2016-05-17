@@ -56,7 +56,11 @@ Make sure everything is up to date
     >>>> cv2.__version__
     '3.1.0'
 
-## Step 6 - Install Cardigan
+## Step 6 - Install mp4box
+
+    sudo apt-get install gpac
+
+## Step 7 - Install Cardigan
 
     $ cd ~
     $ git clone https://github.com/CardiganCam/Cardigan.git
