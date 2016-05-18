@@ -35,9 +35,7 @@ Make sure everything is up to date
     $ mkdir build
     $ cd build
     $ cmake -D CMAKE_BUILD_TYPE=RELEASE \
-	-D CMAKE_INSTALL_PREFIX=/usr/local \
-	-D INSTALL_C_EXAMPLES=OFF \
-	-D BUILD_EXAMPLES=OFF ..
+	-D CMAKE_INSTALL_PREFIX=/usr/local ..
 
 #### Make
 
