@@ -66,3 +66,11 @@ Make sure everything is up to date
     python ~/Cardigan/main.py
 
 
+## make it run on startup
+
+    $ sudo nano /etc/rc.local
+
+Add this 2 lines
+
+    node /home/Dride/dride-ws/server/app.js
+    python /home/Dride/mainPi.py
