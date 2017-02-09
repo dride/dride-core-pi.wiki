@@ -1,6 +1,7 @@
 In order to calibrate your Cardigan you need to open the file defaults.cfg and edit the variables to fit your needs.
+> Update: You can now calibrate using a simple UI using our app!
 
-Make sure your road frame will look only on the road, Avoid the sky line and the car hood.
+Make sure your road frame will look only on the road, Avoid the skyline and the car hood.
 ![Road frame](https://getcardigan.com/assets/img/1.png)
 
 
